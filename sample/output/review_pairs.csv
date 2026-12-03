@@ -1,0 +1,4 @@
+account_a,name_a,domain_a,account_b,name_b,domain_b,confidence,type,reasons
+A1238,Nimbus Cloud India Pvt Ltd,nimbuscloud.in,A1239,Nimbus Cloud Inc,nimbuscloud.com,0.82,parent_subsidiary,"same brand, different domains (nimbuscloud.in / nimbuscloud.com); name similarity 0.88; guard: possible parent and subsidiary, never auto-merged"
+A1242,Vertex Retail,vertexgroup.com,A1243,Vertex Pharma,vertexgroup.com,0.8,shared_domain,same domain vertexgroup.com; name similarity 0.69; names differ: possibly separate business units sharing one domain
+A1246,Apex Consulting,apexconsulting.co.uk,A1247,Apex Consulting,apex-consulting.com,0.78,domain_conflict,different domains (apexconsulting.co.uk / apex-consulting.com); same normalised name; guard: identical names on different domains need a human

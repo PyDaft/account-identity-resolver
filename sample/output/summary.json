@@ -1,0 +1,498 @@
+{
+  "tool": "account-identity-resolver",
+  "version": "0.1.0",
+  "summary": {
+    "accounts_read": 247,
+    "accounts_compared": 247,
+    "pairs_compared": 495,
+    "clusters": 19,
+    "duplicate_records": 20,
+    "duplicate_rate_pct": 8.1,
+    "review_pairs": 3,
+    "review_by_kind": {
+      "parent_subsidiary": 1,
+      "shared_domain": 1,
+      "domain_conflict": 1
+    },
+    "thresholds": {
+      "merge_at": 0.9,
+      "review_at": 0.75
+    },
+    "warnings": []
+  },
+  "clusters": [
+    {
+      "cluster_id": "C0001",
+      "survivor": "A1028",
+      "members": [
+        {
+          "account_id": "A1028",
+          "name": "Cobalt Learning Pvt Ltd",
+          "domain": "cobaltlearning.in",
+          "survivor": true,
+          "confidence": 1.0,
+          "reasons": "same domain cobaltlearning.in; same normalised name"
+        },
+        {
+          "account_id": "A1212",
+          "name": "COBALT LEARNING",
+          "domain": "cobaltlearning.in",
+          "survivor": false,
+          "confidence": 1.0,
+          "reasons": "same domain cobaltlearning.in; same normalised name"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C0002",
+      "survivor": "A1046",
+      "members": [
+        {
+          "account_id": "A1046",
+          "name": "Everest Media Inc",
+          "domain": "everestmedia.com",
+          "survivor": true,
+          "confidence": 1.0,
+          "reasons": "same domain everestmedia.com; same normalised name"
+        },
+        {
+          "account_id": "A1222",
+          "name": "EVEREST MEDIA",
+          "domain": "everestmedia.com",
+          "survivor": false,
+          "confidence": 1.0,
+          "reasons": "same domain everestmedia.com; same normalised name"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C0003",
+      "survivor": "A1057",
+      "members": [
+        {
+          "account_id": "A1057",
+          "name": "Fernway Foods Private Limited",
+          "domain": "",
+          "survivor": true,
+          "confidence": 1.0,
+          "reasons": "neither record has a usable domain; same normalised name; same country DE"
+        },
+        {
+          "account_id": "A1217",
+          "name": "Fernway Foods",
+          "domain": "",
+          "survivor": false,
+          "confidence": 1.0,
+          "reasons": "neither record has a usable domain; same normalised name; same country DE"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C0004",
+      "survivor": "A1070",
+      "members": [
+        {
+          "account_id": "A1070",
+          "name": "Granite Textiles Pvt Ltd",
+          "domain": "granitetextiles.com",
+          "survivor": true,
+          "confidence": 1.0,
+          "reasons": "same domain granitetextiles.com; same normalised name"
+        },
+        {
+          "account_id": "A1224",
+          "name": "Granite Textiles",
+          "domain": "granitetextiles.com",
+          "survivor": false,
+          "confidence": 1.0,
+          "reasons": "same domain granitetextiles.com; same normalised name"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C0005",
+      "survivor": "A1083",
+      "members": [
+        {
+          "account_id": "A1083",
+          "name": "Ironleaf Mobility Inc",
+          "domain": "ironleafmobility.ae",
+          "survivor": true,
+          "confidence": 1.0,
+          "reasons": "same domain ironleafmobility.ae; same normalised name"
+        },
+        {
+          "account_id": "A1214",
+          "name": "IRONLEAF MOBILITY",
+          "domain": "ironleafmobility.ae",
+          "survivor": false,
+          "confidence": 1.0,
+          "reasons": "same domain ironleafmobility.ae; same normalised name"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C0006",
+      "survivor": "A1105",
+      "members": [
+        {
+          "account_id": "A1105",
+          "name": "Lumen Pharma Ltd",
+          "domain": "lumenpharma.ae",
+          "survivor": true,
+          "confidence": 1.0,
+          "reasons": "same domain lumenpharma.ae; same normalised name"
+        },
+        {
+          "account_id": "A1219",
+          "name": "Lumen  Pharma.",
+          "domain": "lumenpharma.ae",
+          "survivor": false,
+          "confidence": 1.0,
+          "reasons": "same domain lumenpharma.ae; same normalised name"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C0007",
+      "survivor": "A1111",
+      "members": [
+        {
+          "account_id": "A1111",
+          "name": "Meridian Pharma Inc",
+          "domain": "meridianpharma.com",
+          "survivor": true,
+          "confidence": 1.0,
+          "reasons": "same domain meridianpharma.com; same normalised name"
+        },
+        {
+          "account_id": "A1215",
+          "name": "Meridian Pharma",
+          "domain": "meridianpharma.com",
+          "survivor": false,
+          "confidence": 1.0,
+          "reasons": "same domain meridianpharma.com; same normalised name"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C0008",
+      "survivor": "A1122",
+      "members": [
+        {
+          "account_id": "A1122",
+          "name": "Nexa Software LLC",
+          "domain": "nexasoftware.co.in",
+          "survivor": true,
+          "confidence": 1.0,
+          "reasons": "same domain nexasoftware.co.in; same normalised name"
+        },
+        {
+          "account_id": "A1216",
+          "name": "NEXA SOFTWARE",
+          "domain": "nexasoftware.co.in",
+          "survivor": false,
+          "confidence": 1.0,
+          "reasons": "same domain nexasoftware.co.in; same normalised name"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C0009",
+      "survivor": "A1128",
+      "members": [
+        {
+          "account_id": "A1128",
+          "name": "Northwind Textiles LLC",
+          "domain": "northwindtextiles.io",
+          "survivor": true,
+          "confidence": 1.0,
+          "reasons": "same domain northwindtextiles.io; same normalised name"
+        },
+        {
+          "account_id": "A1218",
+          "name": "Northwind  Textiles.",
+          "domain": "northwindtextiles.io",
+          "survivor": false,
+          "confidence": 1.0,
+          "reasons": "same domain northwindtextiles.io; same normalised name"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C0010",
+      "survivor": "A1149",
+      "members": [
+        {
+          "account_id": "A1149",
+          "name": "Prism Robotics Pte Ltd",
+          "domain": "prismrobotics.com",
+          "survivor": true,
+          "confidence": 1.0,
+          "reasons": "same domain prismrobotics.com; same normalised name"
+        },
+        {
+          "account_id": "A1213",
+          "name": "Prism Robotics Pvt Ltd",
+          "domain": "prismrobotics.com",
+          "survivor": false,
+          "confidence": 1.0,
+          "reasons": "same domain prismrobotics.com; same normalised name"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C0011",
+      "survivor": "A1151",
+      "members": [
+        {
+          "account_id": "A1151",
+          "name": "Quarry Learning",
+          "domain": "quarrylearning.ae",
+          "survivor": true,
+          "confidence": 1.0,
+          "reasons": "same domain quarrylearning.ae; same normalised name"
+        },
+        {
+          "account_id": "A1211",
+          "name": "Quarry Learning",
+          "domain": "quarrylearning.ae",
+          "survivor": false,
+          "confidence": 1.0,
+          "reasons": "same domain quarrylearning.ae; same normalised name"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C0012",
+      "survivor": "A1181",
+      "members": [
+        {
+          "account_id": "A1181",
+          "name": "Trident Analytics Inc",
+          "domain": "tridentanalytics.io",
+          "survivor": true,
+          "confidence": 1.0,
+          "reasons": "same domain tridentanalytics.io; same normalised name"
+        },
+        {
+          "account_id": "A1221",
+          "name": "TRIDENT ANALYTICS",
+          "domain": "tridentanalytics.io",
+          "survivor": false,
+          "confidence": 1.0,
+          "reasons": "same domain tridentanalytics.io; same normalised name"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C0013",
+      "survivor": "A1200",
+      "members": [
+        {
+          "account_id": "A1200",
+          "name": "Xylo Energy Inc",
+          "domain": "xyloenergy.in",
+          "survivor": true,
+          "confidence": 1.0,
+          "reasons": "same domain xyloenergy.in; same normalised name"
+        },
+        {
+          "account_id": "A1220",
+          "name": "XYLO ENERGY",
+          "domain": "xyloenergy.in",
+          "survivor": false,
+          "confidence": 1.0,
+          "reasons": "same domain xyloenergy.in; same normalised name"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C0014",
+      "survivor": "A1209",
+      "members": [
+        {
+          "account_id": "A1209",
+          "name": "Zephyr Retail GmbH",
+          "domain": "",
+          "survivor": true,
+          "confidence": 1.0,
+          "reasons": "neither record has a usable domain; same normalised name; same country SG"
+        },
+        {
+          "account_id": "A1223",
+          "name": "ZEPHYR RETAIL",
+          "domain": "",
+          "survivor": false,
+          "confidence": 1.0,
+          "reasons": "neither record has a usable domain; same normalised name; same country SG"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C0015",
+      "survivor": "A1226",
+      "members": [
+        {
+          "account_id": "A1226",
+          "name": "ACME TECHNOLOGIES PRIVATE LIMITED",
+          "domain": "acmetech.in",
+          "survivor": true,
+          "confidence": 1.0,
+          "reasons": "same domain acmetech.in; same normalised name"
+        },
+        {
+          "account_id": "A1225",
+          "name": "Acme Technologies Pvt. Ltd.",
+          "domain": "acmetech.in",
+          "survivor": false,
+          "confidence": 1.0,
+          "reasons": "same domain acmetech.in; same normalised name"
+        },
+        {
+          "account_id": "A1227",
+          "name": "Acme Tech",
+          "domain": "acmetech.in",
+          "survivor": false,
+          "confidence": 1.0,
+          "reasons": "same domain acmetech.in; same normalised name"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C0016",
+      "survivor": "A1229",
+      "members": [
+        {
+          "account_id": "A1229",
+          "name": "Sharma and Sons Pvt Ltd",
+          "domain": "",
+          "survivor": true,
+          "confidence": 1.0,
+          "reasons": "neither record has a usable domain; same normalised name; same country IN"
+        },
+        {
+          "account_id": "A1228",
+          "name": "Sharma & Sons",
+          "domain": "",
+          "survivor": false,
+          "confidence": 1.0,
+          "reasons": "neither record has a usable domain; same normalised name; same country IN"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C0017",
+      "survivor": "A1230",
+      "members": [
+        {
+          "account_id": "A1230",
+          "name": "Zenith Labs",
+          "domain": "zenithlabs.com",
+          "survivor": true,
+          "confidence": 1.0,
+          "reasons": "same domain zenithlabs.com; same normalised name"
+        },
+        {
+          "account_id": "A1231",
+          "name": "Zenith Labs, Inc.",
+          "domain": "zenithlabs.com",
+          "survivor": false,
+          "confidence": 1.0,
+          "reasons": "same domain zenithlabs.com; same normalised name"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C0018",
+      "survivor": "A1233",
+      "members": [
+        {
+          "account_id": "A1233",
+          "name": "Kairos Data Systems LLC",
+          "domain": "kairosdata.io",
+          "survivor": true,
+          "confidence": 0.988,
+          "reasons": "same domain kairosdata.io; name similarity 0.88"
+        },
+        {
+          "account_id": "A1232",
+          "name": "Kairos Data",
+          "domain": "kairosdata.io",
+          "survivor": false,
+          "confidence": 0.988,
+          "reasons": "same domain kairosdata.io; name similarity 0.88"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C0019",
+      "survivor": "A1234",
+      "members": [
+        {
+          "account_id": "A1234",
+          "name": "M\u00fcller Pr\u00e4zision GmbH",
+          "domain": "mueller-praezision.de",
+          "survivor": true,
+          "confidence": 1.0,
+          "reasons": "same domain mueller-praezision.de; same normalised name"
+        },
+        {
+          "account_id": "A1235",
+          "name": "Muller Prazision",
+          "domain": "mueller-praezision.de",
+          "survivor": false,
+          "confidence": 1.0,
+          "reasons": "same domain mueller-praezision.de; same normalised name"
+        }
+      ]
+    }
+  ],
+  "review": [
+    {
+      "a": "A1238",
+      "b": "A1239",
+      "confidence": 0.82,
+      "reasons": [
+        "same brand, different domains (nimbuscloud.in / nimbuscloud.com)",
+        "name similarity 0.88",
+        "guard: possible parent and subsidiary, never auto-merged"
+      ],
+      "kind": "parent_subsidiary",
+      "a_name": "Nimbus Cloud India Pvt Ltd",
+      "b_name": "Nimbus Cloud Inc",
+      "a_domain": "nimbuscloud.in",
+      "b_domain": "nimbuscloud.com"
+    },
+    {
+      "a": "A1242",
+      "b": "A1243",
+      "confidence": 0.8,
+      "reasons": [
+        "same domain vertexgroup.com",
+        "name similarity 0.69",
+        "names differ: possibly separate business units sharing one domain"
+      ],
+      "kind": "shared_domain",
+      "a_name": "Vertex Retail",
+      "b_name": "Vertex Pharma",
+      "a_domain": "vertexgroup.com",
+      "b_domain": "vertexgroup.com"
+    },
+    {
+      "a": "A1246",
+      "b": "A1247",
+      "confidence": 0.78,
+      "reasons": [
+        "different domains (apexconsulting.co.uk / apex-consulting.com)",
+        "same normalised name",
+        "guard: identical names on different domains need a human"
+      ],
+      "kind": "domain_conflict",
+      "a_name": "Apex Consulting",
+      "b_name": "Apex Consulting",
+      "a_domain": "apexconsulting.co.uk",
+      "b_domain": "apex-consulting.com"
+    }
+  ]
+}

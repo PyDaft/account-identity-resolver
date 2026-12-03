@@ -1,0 +1,57 @@
+{
+  "tag": "account-identity-resolver",
+  "title": "Merge duplicate CRM accounts with reasons you can read,",
+  "highlight": "and never merge the wrong ones",
+  "subtitle": "A local-first skill that finds duplicate company records with domain-first, explainable rules, and sends conflicting evidence to a human instead of guessing.",
+  "impact": ["One account per company in pipeline", "Cleaner routing and enrichment", "No silent false merges"],
+  "panels": [
+    {
+      "title": "Inputs and setup",
+      "subtitle": "What you provide. No API keys needed.",
+      "steps": [
+        "Export accounts as CSV: id, name, website or domain",
+        "Add country and created date if you have them",
+        "Map column names with flags if they differ"
+      ],
+      "groups": [
+        {"label": "CRMs and lists", "items": ["hubspot", "salesforce", "zoho", "pipedrive", "attio", "clay", "googlesheets"], "code": ["accounts.csv"]}
+      ]
+    },
+    {
+      "title": "Deterministic resolver",
+      "script": "resolve_accounts.py",
+      "blocks": [
+        {"title": "Normalise", "body": "Domains from URLs and emails; names without legal suffixes (Pvt Ltd, LLP, Inc, GmbH)"},
+        {"title": "Block and score", "body": "Compare only plausible pairs; every score carries its reasons"},
+        {"title": "Guards", "body": "Free mail, shared hosts, parent and subsidiary, and same name on different domains go to review"},
+        {"title": "Cluster and pick survivor", "body": "Union-find on confident pairs; the oldest, fullest record survives"}
+      ]
+    },
+    {
+      "title": "Agent skill diagnosis",
+      "subtitle": "Runs inside the coding agent you already use",
+      "works_with": ["claude", "gemini", "cursor", "github"],
+      "steps": [
+        "Runs the resolver and reads the summary and review pairs",
+        "Walks the user through each review decision with the reasons",
+        "Hands over a merge plan; <b>never merges inside the CRM</b>"
+      ]
+    },
+    {
+      "title": "RevOps outputs",
+      "subtitle": "Sample report, CSV plus Markdown",
+      "stats": [
+        {"big": "8.1%", "small": "of accounts are duplicates"},
+        {"big": "19", "small": "clusters ready to merge"},
+        {"big": "3", "small": "pairs held for a human"},
+        {"big": "0", "small": "false merges on seeded traps"}
+      ],
+      "spec": "<b>Merge plan:</b> survivor and members per cluster, with confidence and reasons",
+      "groups": [
+        {"label": "Where you act on it", "code": ["merge_plan.csv", "review_pairs.csv"], "items": ["hubspot", "salesforce", "slack"]}
+      ]
+    }
+  ],
+  "arrows": ["CSV export", "Pairs + reasons (JSON)", "Merge plan + review list"],
+  "footer": ["Runs 10,000 accounts in seconds", "Zero external Python dependencies", "Every merge explained in plain words", "Built for RevOps and GTM engineers"]
+}

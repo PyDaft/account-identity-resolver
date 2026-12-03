@@ -1,0 +1,40 @@
+cluster_id,account_id,name,domain,survivor,confidence,reasons
+C0001,A1028,Cobalt Learning Pvt Ltd,cobaltlearning.in,yes,1.0,same domain cobaltlearning.in; same normalised name
+C0001,A1212,COBALT LEARNING,cobaltlearning.in,no,1.0,same domain cobaltlearning.in; same normalised name
+C0002,A1046,Everest Media Inc,everestmedia.com,yes,1.0,same domain everestmedia.com; same normalised name
+C0002,A1222,EVEREST MEDIA,everestmedia.com,no,1.0,same domain everestmedia.com; same normalised name
+C0003,A1057,Fernway Foods Private Limited,,yes,1.0,neither record has a usable domain; same normalised name; same country DE
+C0003,A1217,Fernway Foods,,no,1.0,neither record has a usable domain; same normalised name; same country DE
+C0004,A1070,Granite Textiles Pvt Ltd,granitetextiles.com,yes,1.0,same domain granitetextiles.com; same normalised name
+C0004,A1224,Granite Textiles,granitetextiles.com,no,1.0,same domain granitetextiles.com; same normalised name
+C0005,A1083,Ironleaf Mobility Inc,ironleafmobility.ae,yes,1.0,same domain ironleafmobility.ae; same normalised name
+C0005,A1214,IRONLEAF MOBILITY,ironleafmobility.ae,no,1.0,same domain ironleafmobility.ae; same normalised name
+C0006,A1105,Lumen Pharma Ltd,lumenpharma.ae,yes,1.0,same domain lumenpharma.ae; same normalised name
+C0006,A1219,Lumen  Pharma.,lumenpharma.ae,no,1.0,same domain lumenpharma.ae; same normalised name
+C0007,A1111,Meridian Pharma Inc,meridianpharma.com,yes,1.0,same domain meridianpharma.com; same normalised name
+C0007,A1215,Meridian Pharma,meridianpharma.com,no,1.0,same domain meridianpharma.com; same normalised name
+C0008,A1122,Nexa Software LLC,nexasoftware.co.in,yes,1.0,same domain nexasoftware.co.in; same normalised name
+C0008,A1216,NEXA SOFTWARE,nexasoftware.co.in,no,1.0,same domain nexasoftware.co.in; same normalised name
+C0009,A1128,Northwind Textiles LLC,northwindtextiles.io,yes,1.0,same domain northwindtextiles.io; same normalised name
+C0009,A1218,Northwind  Textiles.,northwindtextiles.io,no,1.0,same domain northwindtextiles.io; same normalised name
+C0010,A1149,Prism Robotics Pte Ltd,prismrobotics.com,yes,1.0,same domain prismrobotics.com; same normalised name
+C0010,A1213,Prism Robotics Pvt Ltd,prismrobotics.com,no,1.0,same domain prismrobotics.com; same normalised name
+C0011,A1151,Quarry Learning,quarrylearning.ae,yes,1.0,same domain quarrylearning.ae; same normalised name
+C0011,A1211,Quarry Learning,quarrylearning.ae,no,1.0,same domain quarrylearning.ae; same normalised name
+C0012,A1181,Trident Analytics Inc,tridentanalytics.io,yes,1.0,same domain tridentanalytics.io; same normalised name
+C0012,A1221,TRIDENT ANALYTICS,tridentanalytics.io,no,1.0,same domain tridentanalytics.io; same normalised name
+C0013,A1200,Xylo Energy Inc,xyloenergy.in,yes,1.0,same domain xyloenergy.in; same normalised name
+C0013,A1220,XYLO ENERGY,xyloenergy.in,no,1.0,same domain xyloenergy.in; same normalised name
+C0014,A1209,Zephyr Retail GmbH,,yes,1.0,neither record has a usable domain; same normalised name; same country SG
+C0014,A1223,ZEPHYR RETAIL,,no,1.0,neither record has a usable domain; same normalised name; same country SG
+C0015,A1226,ACME TECHNOLOGIES PRIVATE LIMITED,acmetech.in,yes,1.0,same domain acmetech.in; same normalised name
+C0015,A1225,Acme Technologies Pvt. Ltd.,acmetech.in,no,1.0,same domain acmetech.in; same normalised name
+C0015,A1227,Acme Tech,acmetech.in,no,1.0,same domain acmetech.in; same normalised name
+C0016,A1229,Sharma and Sons Pvt Ltd,,yes,1.0,neither record has a usable domain; same normalised name; same country IN
+C0016,A1228,Sharma & Sons,,no,1.0,neither record has a usable domain; same normalised name; same country IN
+C0017,A1230,Zenith Labs,zenithlabs.com,yes,1.0,same domain zenithlabs.com; same normalised name
+C0017,A1231,"Zenith Labs, Inc.",zenithlabs.com,no,1.0,same domain zenithlabs.com; same normalised name
+C0018,A1233,Kairos Data Systems LLC,kairosdata.io,yes,0.988,same domain kairosdata.io; name similarity 0.88
+C0018,A1232,Kairos Data,kairosdata.io,no,0.988,same domain kairosdata.io; name similarity 0.88
+C0019,A1234,Müller Präzision GmbH,mueller-praezision.de,yes,1.0,same domain mueller-praezision.de; same normalised name
+C0019,A1235,Muller Prazision,mueller-praezision.de,no,1.0,same domain mueller-praezision.de; same normalised name

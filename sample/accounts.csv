@@ -1,0 +1,248 @@
+account_id,name,website,country,owner,created_at
+A1041,Emberly Media Ltd,https://www.emberlymedia.com,AE,Rohit,2025-10-02
+A1180,Tidewater Pharma,tidewaterpharma.io,US,Farah,2025-08-08
+A1213,Prism Robotics Pvt Ltd,prismrobotics.com,IN,Rohit,2026-06-15
+A1151,Quarry Learning,https://www.quarrylearning.ae,AE,Karan,2025-05-16
+A1042,Emberly Robotics,https://www.emberlyrobotics.co.in,IN,Meera,2025-12-13
+A1142,Pinnacle Capital LLP,https://www.pinnaclecapital.com,AE,Farah,2025-03-13
+A1153,Quill Analytics Ltd,,SG,Meera,2025-05-20
+A1024,Cedar Robotics Private Limited,https://www.cedarrobotics.de,DE,Rohit,2025-05-22
+A1091,Kestrel Retail GmbH,kestrelretail.co.in,IN,Meera,2025-07-18
+A1099,Larkspur Robotics Ltd,larkspurrobotics.io,US,Ananya,2025-09-13
+A1122,Nexa Software LLC,https://www.nexasoftware.co.in,IN,Ananya,2025-08-11
+A1194,Vantage Logistics Pte Ltd,https://www.vantagelogistics.co.uk,GB,Vikram,2025-07-09
+A1199,Willow Robotics Ltd,willowrobotics.io,US,Karan,2025-10-27
+A1098,Larkspur Health LLC,larkspurhealth.com,SG,Farah,2025-09-01
+A1135,Opal Foods Pvt Ltd,opalfoods.com,GB,Farah,2025-11-22
+A1116,Monsoon Fintech Private Limited,https://www.monsoonfintech.com,GB,Karan,2025-04-17
+A1138,Opal Media Pte Ltd,,DE,Vikram,2025-01-19
+A1055,Fernway Capital Ltd,https://www.fernwaycapital.io,US,Rohit,2025-06-05
+A1232,Kairos Data,kairosdata.io,US,Ananya,2026-06-02
+A1143,Pinnacle Learning Pte Ltd,pinnaclelearning.com,US,Ananya,2025-06-14
+A1118,Nexa Capital,nexacapital.com.sg,SG,Karan,2025-10-26
+A1062,Garnet Foods,,AE,Ananya,2025-06-22
+A1082,Ironleaf Logistics GmbH,https://www.ironleaflogistics.co.in,IN,Vikram,2025-10-09
+A1104,Lumen Mobility Inc,https://www.lumenmobility.co.in,IN,Farah,2025-09-18
+A1071,Harbor Logistics LLP,harborlogistics.co.in,IN,Vikram,2025-01-17
+A1049,Falcon Capital Pte Ltd,falconcapital.com,AE,Farah,2025-12-19
+A1227,Acme Tech,http://acmetech.in/contact?ref=g2,IN,Ananya,2026-09-15
+A1129,Oakridge Energy LLC,oakridgeenergy.ae,AE,Rohit,2025-11-08
+A1139,Opal Mobility Pte Ltd,https://www.opalmobility.de,DE,Karan,2025-07-17
+A1078,Indigo Health LLP,indigohealth.com,AE,Meera,2025-11-18
+A1171,Sable Pharma Inc,sablepharma.io,US,Karan,2025-10-11
+A1156,Quill Retail Private Limited,https://www.quillretail.co.uk,GB,Meera,2025-07-15
+A1002,Aarav Fintech LLC,https://www.aaravfintech.com,AE,Vikram,2025-12-04
+A1239,Nimbus Cloud Inc,nimbuscloud.com,US,Meera,2026-06-24
+A1187,Umbra Logistics Pvt Ltd,https://www.umbralogistics.com,US,Vikram,2025-03-09
+A1208,Zephyr Fintech Private Limited,https://www.zephyrfintech.com,US,Meera,2025-06-06
+A1218,Northwind  Textiles.,northwindtextiles.io,US,Meera,2026-08-11
+A1043,Emberly Textiles,https://www.emberlytextiles.com,IN,Rohit,2025-07-24
+A1050,Falcon Fintech LLC,falconfintech.io,US,Farah,2025-11-07
+A1083,Ironleaf Mobility Inc,https://www.ironleafmobility.ae,AE,Rohit,2025-03-03
+A1163,Riverstone Foods Ltd,riverstonefoods.de,DE,Ananya,2025-04-18
+A1068,Granite Fintech LLP,granitefintech.com.sg,SG,Farah,2025-06-25
+A1203,Xylo Media GmbH,xylomedia.com,DE,Ananya,2025-08-13
+A1161,Redwood Media,redwoodmedia.io,US,Meera,2025-04-04
+A1070,Granite Textiles Pvt Ltd,https://www.granitetextiles.com,IN,Vikram,2025-06-28
+A1128,Northwind Textiles LLC,northwindtextiles.io,US,Meera,2025-05-12
+A1076,Helios Software LLC,heliossoftware.in,IN,Farah,2025-12-16
+A1167,Riverstone Retail,riverstoneretail.com,US,Karan,2025-10-09
+A1037,Dunmore Health Pte Ltd,dunmorehealth.com,AE,Ananya,2025-11-15
+A1179,Tidewater Media Inc,https://www.tidewatermedia.in,IN,Vikram,2025-08-26
+A1010,Alder Learning Pte Ltd,https://www.alderlearning.com.sg,SG,Farah,2025-01-17
+A1103,Lumen Logistics,https://www.lumenlogistics.io,US,Meera,2025-05-15
+A1126,Northwind Retail Ltd,northwindretail.io,US,Vikram,2025-03-11
+A1136,Opal Health Inc,https://www.opalhealth.ae,AE,Karan,2025-04-22
+A1077,Indigo Foods Ltd,https://www.indigofoods.ae,AE,Meera,2025-11-18
+A1245,Desi Threads,desithreads.myshopify.com,IN,Ananya,2026-03-25
+A1007,Aarav Textiles Private Limited,aaravtextiles.com,DE,Karan,2025-09-18
+A1036,Dunmore Capital Ltd,,SG,Meera,2025-06-18
+A1220,XYLO ENERGY,xyloenergy.in,IN,Vikram,2026-03-25
+A1131,Oakridge Logistics Pvt Ltd,oakridgelogistics.com,IN,Meera,2025-09-09
+A1234,Müller Präzision GmbH,mueller-praezision.de,DE,Rohit,2026-02-14
+A1148,Prism Retail Pte Ltd,https://www.prismretail.io,US,Rohit,2025-07-19
+A1216,NEXA SOFTWARE,https://www.nexasoftware.co.in,IN,Ananya,2026-01-17
+A1110,Meridian Fintech Ltd,https://www.meridianfintech.co.in,IN,Meera,2025-01-21
+A1087,Kestrel Learning Private Limited,kestrellearning.io,US,Karan,2025-11-23
+A1145,Prism Health,,DE,Farah,2025-03-03
+A1200,Xylo Energy Inc,xyloenergy.in,IN,Vikram,2025-02-09
+A1046,Everest Media Inc,https://www.everestmedia.com,US,Karan,2025-03-22
+A1224,Granite Textiles,granitetextiles.com,IN,Vikram,2026-01-28
+A1146,Prism Learning Private Limited,prismlearning.com,SG,Vikram,2025-12-25
+A1186,Umbra Learning Ltd,umbralearning.com,IN,Rohit,2025-04-13
+A1114,Monsoon Analytics GmbH,https://www.monsoonanalytics.com.sg,SG,Farah,2025-07-14
+A1012,Alder Pharma LLP,https://www.alderpharma.com,SG,Karan,2025-08-17
+A1185,Umbra Health Inc,umbrahealth.co.uk,GB,Karan,2025-11-23
+A1202,Xylo Logistics GmbH,,IN,Meera,2025-04-26
+A1238,Nimbus Cloud India Pvt Ltd,nimbuscloud.in,IN,Meera,2026-04-18
+A1009,Alder Foods GmbH,alderfoods.io,US,Farah,2025-08-07
+A1097,Larkspur Foods,larkspurfoods.com,IN,Farah,2025-01-24
+A1207,Yarrow Pharma Inc,https://www.yarrowpharma.io,US,Vikram,2025-03-18
+A1165,Riverstone Mobility Pvt Ltd,https://www.riverstonemobility.com.sg,SG,Meera,2025-05-16
+A1039,Emberly Analytics Pte Ltd,https://www.emberlyanalytics.co.in,IN,Karan,2025-07-10
+A1112,Meridian Software Pte Ltd,meridiansoftware.com,DE,Farah,2025-07-25
+A1172,Saffron Analytics LLC,saffronanalytics.co.uk,GB,Vikram,2025-01-20
+A1182,Trident Health Ltd,https://www.tridenthealth.in,IN,Karan,2025-09-25
+A1222,EVEREST MEDIA,https://www.everestmedia.com,US,Karan,2026-05-03
+A1177,Tidewater Capital GmbH,tidewatercapital.ae,AE,Vikram,2025-06-09
+A1233,Kairos Data Systems LLC,https://kairosdata.io/about,US,Rohit,2026-04-27
+A1045,Everest Logistics Private Limited,https://www.everestlogistics.in,IN,Karan,2025-08-04
+A1014,Bluepeak Foods LLC,https://www.bluepeakfoods.in,IN,Meera,2025-06-24
+A1175,Saffron Software Ltd,https://www.saffronsoftware.in,IN,Vikram,2025-04-08
+A1047,Everest Pharma Pte Ltd,everestpharma.com,SG,Meera,2025-12-17
+A1155,Quill Foods Pvt Ltd,,US,Rohit,2025-12-25
+A1236,Lotus Interiors,lotus.interiors@gmail.com,IN,Ananya,2026-10-15
+A1020,Cedar Capital,cedarcapital.co.in,IN,Karan,2025-09-26
+A1060,Fernway Software,fernwaysoftware.com,GB,Farah,2025-10-22
+A1056,Fernway Fintech Inc,https://www.fernwayfintech.com,GB,Meera,2025-10-04
+A1137,Opal Logistics LLC,https://www.opallogistics.com,DE,Farah,2025-04-28
+A1205,Yarrow Learning GmbH,yarrowlearning.com,GB,Meera,2025-11-21
+A1159,Redwood Foods,https://www.redwoodfoods.in,IN,Vikram,2025-03-17
+A1085,Juniper Logistics GmbH,https://www.juniperlogistics.com,IN,Rohit,2025-07-07
+A1033,Deltaline Fintech Pte Ltd,https://www.deltalinefintech.co.uk,GB,Ananya,2025-07-17
+A1133,Oakridge Textiles Inc,oakridgetextiles.in,IN,Ananya,2025-10-15
+A1101,Lumen Foods,lumenfoods.com,AE,Farah,2025-03-19
+A1228,Sharma & Sons,,IN,Rohit,2026-04-03
+A1090,Kestrel Mobility LLP,kestrelmobility.io,US,Vikram,2025-04-20
+A1124,Northwind Learning,northwindlearning.in,IN,Ananya,2025-03-21
+A1022,Cedar Foods,cedarfoods.co.uk,GB,Vikram,2025-04-26
+A1001,Aarav Capital LLC,aaravcapital.com.sg,SG,Ananya,2025-07-18
+A1011,Alder Mobility Inc,https://www.aldermobility.com.sg,SG,Farah,2025-08-14
+A1125,Northwind Pharma LLC,https://www.northwindpharma.ae,AE,Ananya,2025-11-04
+A1095,Larkspur Analytics Pvt Ltd,,DE,Rohit,2025-02-14
+A1013,Alder Retail Pte Ltd,https://www.alderretail.co.uk,GB,Meera,2025-03-23
+A1191,Upland Robotics Ltd,https://www.uplandrobotics.co.in,IN,Vikram,2025-10-14
+A1066,Garnet Textiles Ltd,garnettextiles.com.sg,SG,Ananya,2025-06-03
+A1144,Pinnacle Media Pvt Ltd,https://www.pinnaclemedia.com,DE,Farah,2025-03-05
+A1206,Yarrow Media Private Limited,yarrowmedia.com,DE,Meera,2025-10-04
+A1048,Everest Robotics LLC,https://www.everestrobotics.co.in,IN,Farah,2025-05-26
+A1064,Garnet Robotics LLP,,IN,Meera,2025-01-08
+A1158,Redwood Energy Inc,,US,Farah,2025-10-05
+A1176,Tidewater Analytics,https://www.tidewateranalytics.ae,AE,Farah,2025-08-28
+A1244,Chai Point Store,chaipoint.myshopify.com,IN,Meera,2026-04-23
+A1028,Cobalt Learning Pvt Ltd,https://www.cobaltlearning.in,IN,Ananya,2025-12-28
+A1120,Nexa Foods Pte Ltd,nexafoods.in,IN,Ananya,2025-05-08
+A1204,Yarrow Health Pte Ltd,https://www.yarrowhealth.com,SG,Farah,2025-03-08
+A1134,Opal Energy LLP,https://www.opalenergy.com.sg,SG,Ananya,2025-09-25
+A1225,Acme Technologies Pvt. Ltd.,https://www.acmetech.in/,IN,Rohit,2026-04-16
+A1084,Jasper Textiles GmbH,https://www.jaspertextiles.com,GB,Karan,2025-12-15
+A1141,Pinnacle Analytics Pvt Ltd,https://www.pinnacleanalytics.ae,AE,Ananya,2025-12-11
+A1235,Muller Prazision,mueller-praezision.de,DE,Ananya,2026-10-13
+A1015,Bluepeak Logistics Private Limited,https://www.bluepeaklogistics.co.uk,GB,Farah,2025-02-28
+A1029,Cobalt Media,cobaltmedia.com.sg,SG,Meera,2025-05-04
+A1059,Fernway Retail,https://www.fernwayretail.com,IN,Rohit,2025-04-12
+A1111,Meridian Pharma Inc,https://www.meridianpharma.com,IN,Karan,2025-10-04
+A1102,Lumen Learning Pvt Ltd,lumenlearning.com,US,Rohit,2025-02-05
+A1147,Prism Mobility GmbH,prismmobility.io,US,Karan,2025-08-03
+A1188,Upland Foods,https://www.uplandfoods.io,US,Vikram,2025-03-02
+A1016,Bluepeak Media GmbH,bluepeakmedia.com,AE,Ananya,2025-07-21
+A1193,Vantage Fintech Ltd,vantagefintech.com,IN,Karan,2025-02-05
+A1081,Ironleaf Fintech LLC,ironleaffintech.com,DE,Farah,2025-03-14
+A1212,COBALT LEARNING,cobaltlearning.in,IN,Ananya,2026-07-21
+A1119,Nexa Fintech,nexafintech.in,IN,Ananya,2025-02-17
+A1044,Everest Energy LLC,https://www.everestenergy.com,DE,Ananya,2025-12-15
+A1230,Zenith Labs,zenithlabs.com,US,Meera,2026-02-26
+A1229,Sharma and Sons Pvt Ltd,,IN,Rohit,2026-01-25
+A1121,Nexa Media Private Limited,https://www.nexamedia.com,US,Karan,2025-09-13
+A1040,Emberly Logistics,emberlylogistics.com,AE,Karan,2025-11-09
+A1006,Aarav Robotics Inc,https://www.aaravrobotics.in,IN,Farah,2025-12-17
+A1209,Zephyr Retail GmbH,,SG,Ananya,2025-07-04
+A1008,Alder Energy GmbH,https://www.alderenergy.com,US,Vikram,2025-07-28
+A1168,Sable Energy Pvt Ltd,sableenergy.com,AE,Ananya,2025-06-03
+A1005,Aarav Retail LLC,aaravretail.io,US,Ananya,2025-07-26
+A1231,"Zenith Labs, Inc.",WWW.ZENITHLABS.COM,US,Ananya,2026-06-06
+A1023,Cedar Media Pvt Ltd,,IN,Farah,2025-10-17
+A1054,Falcon Robotics Private Limited,falconrobotics.com,GB,Karan,2025-10-27
+A1195,Vantage Retail LLC,,GB,Meera,2025-09-09
+A1026,Cedar Textiles,https://www.cedartextiles.com,SG,Farah,2025-06-01
+A1140,Opal Retail Pvt Ltd,https://www.opalretail.com,DE,Rohit,2025-10-21
+A1240,Orbit Logistics,orbitlogistics.com,IN,Ananya,2026-09-22
+A1196,Vireo Learning Pvt Ltd,vireolearning.ae,AE,Meera,2025-11-03
+A1027,Cobalt Health LLP,https://www.cobalthealth.in,IN,Meera,2025-07-07
+A1088,Kestrel Logistics Inc,,IN,Ananya,2025-11-13
+A1215,Meridian Pharma,https://www.meridianpharma.com,IN,Karan,2026-09-08
+A1183,Trident Retail,tridentretail.de,DE,Ananya,2025-06-09
+A1192,Vantage Capital LLC,vantagecapital.com,IN,Rohit,2025-08-06
+A1065,Garnet Software Pte Ltd,https://www.garnetsoftware.ae,AE,Ananya,2025-11-27
+A1152,Quarry Retail Inc,quarryretail.com,DE,Rohit,2025-09-13
+A1247,Apex Consulting,apex-consulting.com,US,Meera,2026-08-02
+A1219,Lumen  Pharma.,lumenpharma.ae,AE,Vikram,2026-08-18
+A1190,Upland Mobility Pvt Ltd,uplandmobility.co.in,IN,Karan,2025-03-12
+A1197,Willow Energy Inc,willowenergy.in,IN,Rohit,2025-07-16
+A1063,Garnet Media Pte Ltd,https://www.garnetmedia.com,SG,Karan,2025-09-05
+A1217,Fernway Foods,,DE,Karan,2026-01-20
+A1173,Saffron Energy Private Limited,https://www.saffronenergy.com,AE,Karan,2025-08-13
+A1004,Aarav Mobility Pvt Ltd,https://www.aaravmobility.co.in,IN,Farah,2025-07-25
+A1170,Sable Logistics Pvt Ltd,,GB,Meera,2025-06-12
+A1075,Helios Robotics LLP,https://www.heliosrobotics.in,IN,Karan,2025-01-11
+A1221,TRIDENT ANALYTICS,tridentanalytics.io,US,Vikram,2026-03-27
+A1169,Sable Fintech LLP,,SG,Farah,2025-05-16
+A1113,Meridian Textiles LLP,meridiantextiles.io,US,Vikram,2025-07-27
+A1150,Prism Textiles Pvt Ltd,https://www.prismtextiles.com.sg,SG,Meera,2025-04-06
+A1201,Xylo Learning Ltd,https://www.xylolearning.co.uk,GB,Karan,2025-01-07
+A1086,Juniper Mobility GmbH,https://www.junipermobility.co.in,IN,Karan,2025-03-27
+A1108,Meridian Analytics,meridiananalytics.com,IN,Vikram,2025-01-06
+A1094,Kinetic Logistics Inc,https://www.kineticlogistics.com,IN,Karan,2025-01-27
+A1017,Bluepeak Mobility GmbH,bluepeakmobility.com.sg,SG,Farah,2025-04-28
+A1164,Riverstone Media,https://www.riverstonemedia.co.uk,GB,Vikram,2025-05-03
+A1115,Monsoon Capital Ltd,monsooncapital.co.in,IN,Karan,2025-12-13
+A1057,Fernway Foods Private Limited,,DE,Karan,2025-10-19
+A1154,Quill Capital Ltd,quillcapital.com,IN,Farah,2025-11-23
+A1106,Lumen Retail Pvt Ltd,https://www.lumenretail.in,IN,Meera,2025-04-25
+A1237,Banyan Caterers,banyancaterers@gmail.com,IN,Rohit,2026-02-03
+A1100,Larkspur Software Private Limited,larkspursoftware.io,US,Rohit,2025-05-25
+A1123,Northwind Foods LLP,northwindfoods.io,US,Rohit,2025-05-28
+A1058,Fernway Learning Pvt Ltd,https://www.fernwaylearning.com,DE,Rohit,2025-11-20
+A1214,IRONLEAF MOBILITY,ironleafmobility.ae,AE,Rohit,2026-08-14
+A1166,Riverstone Pharma,https://www.riverstonepharma.com,US,Rohit,2025-06-22
+A1174,Saffron Retail GmbH,https://www.saffronretail.com.sg,SG,Karan,2025-06-16
+A1021,Cedar Energy Pvt Ltd,https://www.cedarenergy.in,IN,Farah,2025-11-12
+A1074,Helios Retail Pvt Ltd,https://www.heliosretail.io,US,Vikram,2025-02-10
+A1211,Quarry Learning,https://www.quarrylearning.ae,AE,Karan,2026-06-06
+A1073,Helios Health Inc,https://www.helioshealth.com,IN,Karan,2025-07-17
+A1031,Cobalt Robotics Inc,https://www.cobaltrobotics.com.sg,SG,Meera,2025-05-16
+A1149,Prism Robotics Pte Ltd,prismrobotics.com,IN,Rohit,2025-08-28
+A1127,Northwind Software LLC,,DE,Meera,2025-02-23
+A1061,Garnet Analytics Ltd,https://www.garnetanalytics.io,US,Rohit,2025-07-24
+A1107,Lumen Robotics GmbH,lumenrobotics.co.uk,GB,Karan,2025-01-13
+A1181,Trident Analytics Inc,tridentanalytics.io,US,Vikram,2025-03-03
+A1132,Oakridge Media LLC,https://www.oakridgemedia.com.sg,SG,Meera,2025-12-18
+A1242,Vertex Retail,vertexgroup.com,IN,Rohit,2026-06-28
+A1025,Cedar Software LLP,,IN,Ananya,2025-02-11
+A1032,Deltaline Analytics Pte Ltd,https://www.deltalineanalytics.in,IN,Meera,2025-11-10
+A1130,Oakridge Fintech Private Limited,https://www.oakridgefintech.com,US,Ananya,2025-08-17
+A1035,Deltaline Software LLP,https://www.deltalinesoftware.com,IN,Ananya,2025-04-21
+A1117,Monsoon Software Private Limited,monsoonsoftware.com.sg,SG,Rohit,2025-09-10
+A1246,Apex Consulting,apexconsulting.co.uk,GB,Ananya,2026-03-23
+A1226,ACME TECHNOLOGIES PRIVATE LIMITED,acmetech.in,IN,Rohit,2026-04-03
+A1243,Vertex Pharma,vertexgroup.com,IN,Meera,2026-05-22
+A1210,Zephyr Software Inc,,GB,Meera,2025-02-25
+A1096,Larkspur Fintech,larkspurfintech.com.sg,SG,Rohit,2025-11-07
+A1109,Meridian Energy Inc,meridianenergy.io,US,Ananya,2025-10-13
+A1069,Granite Retail,graniteretail.com,DE,Karan,2025-08-18
+A1162,Redwood Robotics LLC,https://www.redwoodrobotics.io,US,Ananya,2025-12-21
+A1019,Bluepeak Textiles LLC,bluepeaktextiles.com,US,Rohit,2025-04-05
+A1038,Dunmore Software Pvt Ltd,https://www.dunmoresoftware.com,IN,Rohit,2025-07-16
+A1052,Falcon Media Ltd,https://www.falconmedia.in,IN,Ananya,2025-11-06
+A1105,Lumen Pharma Ltd,https://www.lumenpharma.ae,AE,Vikram,2025-06-20
+A1198,Willow Learning GmbH,https://www.willowlearning.co.in,IN,Ananya,2025-04-18
+A1080,Indigo Retail Pvt Ltd,indigoretail.com,AE,Rohit,2025-01-28
+A1223,ZEPHYR RETAIL,,SG,Ananya,2026-05-17
+A1093,Kinetic Health,https://www.kinetichealth.com,DE,Rohit,2025-10-04
+A1184,Umbra Foods Ltd,https://www.umbrafoods.com,SG,Vikram,2025-06-06
+A1189,Upland Logistics Pvt Ltd,https://www.uplandlogistics.com,IN,Meera,2025-12-18
+A1053,Falcon Mobility,https://www.falconmobility.ae,AE,Meera,2025-04-11
+A1178,Tidewater Health,tidewaterhealth.co.uk,GB,Rohit,2025-12-13
+A1018,Bluepeak Software,bluepeaksoftware.ae,AE,Meera,2025-10-11
+A1003,Aarav Media Private Limited,aaravmedia.com,US,Farah,2025-06-09
+A1051,Falcon Health Ltd,,IN,Meera,2025-07-01
+A1079,Indigo Pharma,https://www.indigopharma.co.in,IN,Rohit,2025-07-17
+A1092,Kinetic Analytics,kineticanalytics.co.in,IN,Meera,2025-05-09
+A1160,Redwood Learning LLP,redwoodlearning.com,AE,Rohit,2025-04-27
+A1157,Redwood Analytics GmbH,redwoodanalytics.co.in,IN,Meera,2025-07-20
+A1089,Kestrel Media Pvt Ltd,kestrelmedia.de,DE,Vikram,2025-12-16
+A1241,Orbit Labs,orbitlabs.ai,US,Rohit,2026-07-01
+A1067,Granite Analytics Private Limited,https://www.graniteanalytics.com,US,Vikram,2025-03-04
+A1030,Cobalt Pharma,cobaltpharma.co.in,IN,Vikram,2025-06-25
+A1072,Harbor Mobility,harbormobility.co.uk,GB,Rohit,2025-04-24
+A1034,Deltaline Logistics,deltalinelogistics.de,DE,Ananya,2025-02-20
